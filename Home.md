@@ -1,5 +1,5 @@
 #INICIO
-Desde esta wiki se pretende explicar todos los pasos a seguir para desarrollar y hacer funcionar correctamente un aplicación para Sensortag 2.0 cuya función es básica (apagar o encender un LED) pero que tiene funcinalidades muy interesantes como el soporte Coap Multicast (para enviar órdenes a varios nodos a la vez) y la actualización del software por el aire (OTA).  
+Desde esta wiki se pretende explicar todos los pasos a seguir para desarrollar y hacer funcionar correctamente un aplicación para Sensortag 2.0 cuya función es básica (apagar o encender un LED) pero que tiene funcionalidades muy interesantes como; el soporte Coap Multicast (para enviar órdenes a varios nodos a la vez) y la actualización del software por el aire (OTA).  
 Este proyecto no aporta nada nuevo si tomamos cada una de las partes por separado. Sin embargo si se unen todas ellas se obtiene una aplicación fácilmente modificable y con funcionalidades muy interesante en el desarrollo de IoT y centrada en disminuir el consumo hasta el más bajo nivel posible para obtener una vida mínima de funcionamiento de 10000h en la aplicación mostrada en este repositorio.  
 Como ya he dicho este proyecto es la suma o unión de otros así contiene partes de los siguientes:  
 + [Contiki Project] (URL "https://github.com/contiki-os/contiki")

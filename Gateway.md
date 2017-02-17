@@ -17,7 +17,7 @@ Así seguimos los siguientes pasos para configurar el gateway:
 2. Se abre una nueva ventana de terminal con la siguiente ruta (dentro del directorio raíz del proyecto) y se ejecuta la orden:  
 ```
 cd /tools/cc2538-bsl
-python cc2538-bsl.py -e -w -v -b 460800 -p /dev/ttyUSB0 /path/to/file.bin
+sudo python cc2538-bsl.py -e -w -v -b 460800 -p /dev/ttyUSB0 /path/to/file.bin
 ```
 Sustituyendo `/path/to/file.bin` por la ruta hasta el archivo .bin generado anteriormente. Se recomienda copiar el .bin al directorio de cc2538-bsl para facilitar y reducir el código de la línea (menos trabajo).  
  Los argumentos de entrada al programa son los siguientes:  
@@ -34,7 +34,7 @@ Para usar el gateway es necesario "forzar" la dirección introduciendo un prefij
  Se consigue mediante la herramienta (incluida en Contiki) *Tunslip6*. Las órdenes a ejecutar son las siguientes:  
 ```
 cd /tools/
-sudo tunslip6 aaaa::1/64
+sudo ./tunslip6 aaaa::1/64
 ```
 Esta orden forzará el prefijo y se podrá obtener la información del gateway mediante navegador web. Para ello solo es necesario introducir la dirección con el prefijo introducido que el programa devuelve tras completar su objetivo.  
 Para obtener los datos de debug del gateway se debe conectar mediante puerto serie con el PC usando [*putty*](URL "http://www.putty.org/").

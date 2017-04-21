@@ -26,12 +26,12 @@ Una vez abierto y seleccionado el dispositivo y el debugger de nuestro Sensortag
 En esta sección se describe el método para debugear el Sensortag usando el serial port y el Devpack usado anteriormente para cargar el firmware en el mismo Sensortag. Se hace uso de la herramienta de Contiki *Serialdump* ejecutando el siguiente código:
 ```
 cd /tools/sky
-sudo ./serialdump-linux -b115200 /dev/ttyS0
+sudo ./serialdump-linux -b115200 /dev/ttyACM0
 ```
 Los parámetros necesarios para el uso del programa son dos:
 * *Baud Rate*: El sensortag tiene un baud rate de 115200 para debug. Este parámetro puede ser modificado desde el archvio *contiki-cong.h* de
 la plataforma aunque no se recomienda su modificación.
 * *Puerto Serie*: El puerto por el cuál se debe escuchar. Es posible que el puerto serie usado por el dispositivo no sea el S0.
 Para saber que puertos están en se ejecuta el siguiente comando:
-`dmesg | grep tty`. Es sólo cuestión de probar cuál es el correcto en cada ocasión, pero por experiencia propia suele ser el puerto serie (S0,S1,S2,...)
+`dmesg | grep tty`. Es sólo cuestión de probar cuál es el correcto en cada ocasión, pero por experiencia propia suele ser el puerto serie (ACM0,ACM1,ACM2,...)
 de valor más bajo en activo.
